@@ -1,0 +1,2299 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//steam-wishlist-tracker//calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Steam releases (Top 1,000)
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:5527800@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:No Asteroids
+DESCRIPTION:Released · last wishlist rank #480\nhttps://store.steampowered
+ .com/app/5527800/
+URL:https://store.steampowered.com/app/5527800/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5472080@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:SHRED A BILLION
+DESCRIPTION:Released · last wishlist rank #930\nhttps://store.steampowered
+ .com/app/5472080/
+URL:https://store.steampowered.com/app/5472080/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2861730@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Food Devils
+DESCRIPTION:Released · last wishlist rank #937\nhttps://store.steampowered
+ .com/app/2861730/
+URL:https://store.steampowered.com/app/2861730/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4009490@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Arctic Drive
+DESCRIPTION:Released · last wishlist rank #382\nhttps://store.steampowered
+ .com/app/4009490/
+URL:https://store.steampowered.com/app/4009490/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3109590@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Cat Cafe Manager 2: Big City Bliss
+DESCRIPTION:Released · last wishlist rank #783\nhttps://store.steampowered
+ .com/app/3109590/
+URL:https://store.steampowered.com/app/3109590/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4253570@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Reshine
+DESCRIPTION:Released · last wishlist rank #250\nhttps://store.steampowered
+ .com/app/4253570/
+URL:https://store.steampowered.com/app/4253570/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4954970@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:No Body No Problem!
+DESCRIPTION:Released · last wishlist rank #286\nhttps://store.steampowered
+ .com/app/4954970/
+URL:https://store.steampowered.com/app/4954970/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4704000@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Shark Mart
+DESCRIPTION:Released · last wishlist rank #471\nhttps://store.steampowered
+ .com/app/4704000/
+URL:https://store.steampowered.com/app/4704000/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3456950@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Pixel Gun 2
+DESCRIPTION:Released · last wishlist rank #630\nhttps://store.steampowered
+ .com/app/3456950/
+URL:https://store.steampowered.com/app/3456950/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3224600@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Am I Nima
+DESCRIPTION:Released · last wishlist rank #159\nhttps://store.steampowered
+ .com/app/3224600/
+URL:https://store.steampowered.com/app/3224600/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3333850@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Arkheron
+DESCRIPTION:Released · last wishlist rank #160\nhttps://store.steampowered
+ .com/app/3333850/
+URL:https://store.steampowered.com/app/3333850/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1622130@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Our Life: Now & Forever
+DESCRIPTION:Released · last wishlist rank #482\nhttps://store.steampowered
+ .com/app/1622130/
+URL:https://store.steampowered.com/app/1622130/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4776500@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Carry On Together
+DESCRIPTION:Released · last wishlist rank #619\nhttps://store.steampowered
+ .com/app/4776500/
+URL:https://store.steampowered.com/app/4776500/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5189950@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Winx Club - Moonlight Quest
+DESCRIPTION:Released · last wishlist rank #309\nhttps://store.steampowered
+ .com/app/5189950/
+URL:https://store.steampowered.com/app/5189950/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4264000@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Orion Blue
+DESCRIPTION:Released · last wishlist rank #630\nhttps://store.steampowered
+ .com/app/4264000/
+URL:https://store.steampowered.com/app/4264000/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4653750@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:The Brave Few
+DESCRIPTION:Released · last wishlist rank #473\nhttps://store.steampowered
+ .com/app/4653750/
+URL:https://store.steampowered.com/app/4653750/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3509380@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:GrimKeep
+DESCRIPTION:Released · last wishlist rank #519\nhttps://store.steampowered
+ .com/app/3509380/
+URL:https://store.steampowered.com/app/3509380/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3161310@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Hela: of Mice & Magic
+DESCRIPTION:Released · last wishlist rank #34\nhttps://store.steampowered.
+ com/app/3161310/
+URL:https://store.steampowered.com/app/3161310/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3891160@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:CRYMELIGHT
+DESCRIPTION:Released · last wishlist rank #464\nhttps://store.steampowered
+ .com/app/3891160/
+URL:https://store.steampowered.com/app/3891160/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4414620@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Book Nook
+DESCRIPTION:Released · last wishlist rank #520\nhttps://store.steampowered
+ .com/app/4414620/
+URL:https://store.steampowered.com/app/4414620/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1209970@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Blind Descent
+DESCRIPTION:Released · last wishlist rank #114\nhttps://store.steampowered
+ .com/app/1209970/
+URL:https://store.steampowered.com/app/1209970/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3714450@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Barotrauma - Home & Harbor Expansion
+DESCRIPTION:Released · last wishlist rank #231\nhttps://store.steampowered
+ .com/app/3714450/
+URL:https://store.steampowered.com/app/3714450/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4110770@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Apple Crumble
+DESCRIPTION:Released · last wishlist rank #624\nhttps://store.steampowered
+ .com/app/4110770/
+URL:https://store.steampowered.com/app/4110770/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4542740@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Dinghai: The Ocean Pillar
+DESCRIPTION:Released · last wishlist rank #817\nhttps://store.steampowered
+ .com/app/4542740/
+URL:https://store.steampowered.com/app/4542740/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2272360@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Warhammer 40\,000: Dawn of War IV
+DESCRIPTION:Released · last wishlist rank #16\nhttps://store.steampowered.
+ com/app/2272360/
+URL:https://store.steampowered.com/app/2272360/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1752080@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:HUNGER
+DESCRIPTION:Released · last wishlist rank #36\nhttps://store.steampowered.
+ com/app/1752080/
+URL:https://store.steampowered.com/app/1752080/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2870790@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Dumpster Gang
+DESCRIPTION:Released · last wishlist rank #130\nhttps://store.steampowered
+ .com/app/2870790/
+URL:https://store.steampowered.com/app/2870790/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4084710@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Rayman Legends Retold
+DESCRIPTION:Released · last wishlist rank #157\nhttps://store.steampowered
+ .com/app/4084710/
+URL:https://store.steampowered.com/app/4084710/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4189120@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Debauchery & Magic
+DESCRIPTION:Released · last wishlist rank #273\nhttps://store.steampowered
+ .com/app/4189120/
+URL:https://store.steampowered.com/app/4189120/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3681610@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:DRAGON QUEST MONSTERS: The Withered World
+DESCRIPTION:Released · last wishlist rank #304\nhttps://store.steampowered
+ .com/app/3681610/
+URL:https://store.steampowered.com/app/3681610/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2738170@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Edge of Memories
+DESCRIPTION:Released · last wishlist rank #306\nhttps://store.steampowered
+ .com/app/2738170/
+URL:https://store.steampowered.com/app/2738170/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4200960@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Thief: The Dark Project Remastered
+DESCRIPTION:Released · last wishlist rank #397\nhttps://store.steampowered
+ .com/app/4200960/
+URL:https://store.steampowered.com/app/4200960/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2686570@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Waltz and Jam
+DESCRIPTION:Released · last wishlist rank #821\nhttps://store.steampowered
+ .com/app/2686570/
+URL:https://store.steampowered.com/app/2686570/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2710920@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Aeterna Lucis
+DESCRIPTION:Released · last wishlist rank #850\nhttps://store.steampowered
+ .com/app/2710920/
+URL:https://store.steampowered.com/app/2710920/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5152560@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Quadrillion Carrots
+DESCRIPTION:Released · last wishlist rank #942\nhttps://store.steampowered
+ .com/app/5152560/
+URL:https://store.steampowered.com/app/5152560/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4004820@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:FreeStyle Football 2
+DESCRIPTION:Released · last wishlist rank #985\nhttps://store.steampowered
+ .com/app/4004820/
+URL:https://store.steampowered.com/app/4004820/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4504970@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:AetherCycle
+DESCRIPTION:Released · last wishlist rank #222\nhttps://store.steampowered
+ .com/app/4504970/
+URL:https://store.steampowered.com/app/4504970/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5275590@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Dirt Town
+DESCRIPTION:Released · last wishlist rank #281\nhttps://store.steampowered
+ .com/app/5275590/
+URL:https://store.steampowered.com/app/5275590/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4461460@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Fantasy Blacksmith Simulator
+DESCRIPTION:Released · last wishlist rank #380\nhttps://store.steampowered
+ .com/app/4461460/
+URL:https://store.steampowered.com/app/4461460/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5427110@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Lost Bitcoin
+DESCRIPTION:Released · last wishlist rank #567\nhttps://store.steampowered
+ .com/app/5427110/
+URL:https://store.steampowered.com/app/5427110/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4018610@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:A Game About Digging A Hole™ Together
+DESCRIPTION:Released · last wishlist rank #666\nhttps://store.steampowered
+ .com/app/4018610/
+URL:https://store.steampowered.com/app/4018610/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3788110@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:DungeonBox
+DESCRIPTION:Released · last wishlist rank #374\nhttps://store.steampowered
+ .com/app/3788110/
+URL:https://store.steampowered.com/app/3788110/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4139890@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:TROLLHEIM: GNOMES
+DESCRIPTION:Released · last wishlist rank #267\nhttps://store.steampowered
+ .com/app/4139890/
+URL:https://store.steampowered.com/app/4139890/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5138990@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Unharvest
+DESCRIPTION:Released · last wishlist rank #323\nhttps://store.steampowered
+ .com/app/5138990/
+URL:https://store.steampowered.com/app/5138990/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3419080@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:The Regreening
+DESCRIPTION:Released · last wishlist rank #517\nhttps://store.steampowered
+ .com/app/3419080/
+URL:https://store.steampowered.com/app/3419080/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5117550@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Fart Together
+DESCRIPTION:Released · last wishlist rank #517\nhttps://store.steampowered
+ .com/app/5117550/
+URL:https://store.steampowered.com/app/5117550/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2547010@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Mik
+DESCRIPTION:Released · last wishlist rank #602\nhttps://store.steampowered
+ .com/app/2547010/
+URL:https://store.steampowered.com/app/2547010/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3284200@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Muri: Wildwoods
+DESCRIPTION:Released · last wishlist rank #712\nhttps://store.steampowered
+ .com/app/3284200/
+URL:https://store.steampowered.com/app/3284200/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5026150@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Warhammer 40\,000: Darktide - Sisters Novitiate Class Deluxe Editio
+ n
+DESCRIPTION:Released · last wishlist rank #908\nhttps://store.steampowered
+ .com/app/5026150/
+URL:https://store.steampowered.com/app/5026150/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4150720@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Drunken Goddess Reflux
+DESCRIPTION:Released · last wishlist rank #20\nhttps://store.steampowered.
+ com/app/4150720/
+URL:https://store.steampowered.com/app/4150720/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3734220@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Guns of Eschaton
+DESCRIPTION:Released · last wishlist rank #116\nhttps://store.steampowered
+ .com/app/3734220/
+URL:https://store.steampowered.com/app/3734220/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5478920@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:The Planet Crafter - Magnetaris
+DESCRIPTION:Released · last wishlist rank #866\nhttps://store.steampowered
+ .com/app/5478920/
+URL:https://store.steampowered.com/app/5478920/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2716830@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Don't Fret
+DESCRIPTION:Released · last wishlist rank #995\nhttps://store.steampowered
+ .com/app/2716830/
+URL:https://store.steampowered.com/app/2716830/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2916700@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Attack on Titan 3 / A.O.T. 3
+DESCRIPTION:Released · last wishlist rank #148\nhttps://store.steampowered
+ .com/app/2916700/
+URL:https://store.steampowered.com/app/2916700/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3797790@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Abyssal Lapidary
+DESCRIPTION:Released · last wishlist rank #195\nhttps://store.steampowered
+ .com/app/3797790/
+URL:https://store.steampowered.com/app/3797790/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5208540@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:How to Hunt
+DESCRIPTION:Released · last wishlist rank #355\nhttps://store.steampowered
+ .com/app/5208540/
+URL:https://store.steampowered.com/app/5208540/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3384600@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Professor Layton and the New World of Steam
+DESCRIPTION:Released · last wishlist rank #421\nhttps://store.steampowered
+ .com/app/3384600/
+URL:https://store.steampowered.com/app/3384600/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2262630@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Wish Upon A Llama
+DESCRIPTION:Released · last wishlist rank #446\nhttps://store.steampowered
+ .com/app/2262630/
+URL:https://store.steampowered.com/app/2262630/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5167550@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:MAR: Millions Are Rising
+DESCRIPTION:Released · last wishlist rank #921\nhttps://store.steampowered
+ .com/app/5167550/
+URL:https://store.steampowered.com/app/5167550/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2828020@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Citystate Metropolis
+DESCRIPTION:Released · last wishlist rank #129\nhttps://store.steampowered
+ .com/app/2828020/
+URL:https://store.steampowered.com/app/2828020/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4452700@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:STAGE TOUR
+DESCRIPTION:Released · last wishlist rank #202\nhttps://store.steampowered
+ .com/app/4452700/
+URL:https://store.steampowered.com/app/4452700/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4824220@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Meltdown Crew
+DESCRIPTION:Released · last wishlist rank #236\nhttps://store.steampowered
+ .com/app/4824220/
+URL:https://store.steampowered.com/app/4824220/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4738100@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:10 Million Pixels
+DESCRIPTION:Released · last wishlist rank #309\nhttps://store.steampowered
+ .com/app/4738100/
+URL:https://store.steampowered.com/app/4738100/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4411580@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Geareo
+DESCRIPTION:Released · last wishlist rank #812\nhttps://store.steampowered
+ .com/app/4411580/
+URL:https://store.steampowered.com/app/4411580/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3168560@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Dragon's Brew
+DESCRIPTION:Released · last wishlist rank #879\nhttps://store.steampowered
+ .com/app/3168560/
+URL:https://store.steampowered.com/app/3168560/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2932450@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Airsoft Online
+DESCRIPTION:Released · last wishlist rank #908\nhttps://store.steampowered
+ .com/app/2932450/
+URL:https://store.steampowered.com/app/2932450/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5272700@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:PAWSHOT
+DESCRIPTION:Released · last wishlist rank #652\nhttps://store.steampowered
+ .com/app/5272700/
+URL:https://store.steampowered.com/app/5272700/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2799050@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Mourning Tide
+DESCRIPTION:Released · last wishlist rank #865\nhttps://store.steampowered
+ .com/app/2799050/
+URL:https://store.steampowered.com/app/2799050/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3585490@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Standard Procedures
+DESCRIPTION:Released · last wishlist rank #532\nhttps://store.steampowered
+ .com/app/3585490/
+URL:https://store.steampowered.com/app/3585490/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5246700@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Defilade
+DESCRIPTION:Released · last wishlist rank #44\nhttps://store.steampowered.
+ com/app/5246700/
+URL:https://store.steampowered.com/app/5246700/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3216520@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Sandcastle
+DESCRIPTION:Released · last wishlist rank #156\nhttps://store.steampowered
+ .com/app/3216520/
+URL:https://store.steampowered.com/app/3216520/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3793190@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:American Truck Simulator - Road Trip: RAM & Dodge
+DESCRIPTION:Released · last wishlist rank #315\nhttps://store.steampowered
+ .com/app/3793190/
+URL:https://store.steampowered.com/app/3793190/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4929280@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Act Normal
+DESCRIPTION:Released · last wishlist rank #648\nhttps://store.steampowered
+ .com/app/4929280/
+URL:https://store.steampowered.com/app/4929280/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4234750@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Kaiju Princess: Super Survivor Showdown
+DESCRIPTION:Released · last wishlist rank #459\nhttps://store.steampowered
+ .com/app/4234750/
+URL:https://store.steampowered.com/app/4234750/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4818880@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Sakura no Uta -To Dance Over the Cherry Blossoms-
+DESCRIPTION:Released · last wishlist rank #731\nhttps://store.steampowered
+ .com/app/4818880/
+URL:https://store.steampowered.com/app/4818880/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5589520@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:50 Trillion Grains Of Sand
+DESCRIPTION:Released · last wishlist rank #980\nhttps://store.steampowered
+ .com/app/5589520/
+URL:https://store.steampowered.com/app/5589520/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5337420@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Hardpack Rally
+DESCRIPTION:Released · last wishlist rank #988\nhttps://store.steampowered
+ .com/app/5337420/
+URL:https://store.steampowered.com/app/5337420/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5489350@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Galaxy Unwritten
+DESCRIPTION:Released · last wishlist rank #508\nhttps://store.steampowered
+ .com/app/5489350/
+URL:https://store.steampowered.com/app/5489350/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4830110@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Did You See That?
+DESCRIPTION:Released · last wishlist rank #582\nhttps://store.steampowered
+ .com/app/4830110/
+URL:https://store.steampowered.com/app/4830110/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3399660@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Ant Mill Inc
+DESCRIPTION:Released · last wishlist rank #604\nhttps://store.steampowered
+ .com/app/3399660/
+URL:https://store.steampowered.com/app/3399660/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4672770@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Little Writer Desktop Companion
+DESCRIPTION:Wishlist rank #870 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4672770/
+URL:https://store.steampowered.com/app/4672770/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2295170@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Emberville
+DESCRIPTION:Wishlist rank #37 on 2026-12-19\nhttps://store.steampowered.com
+ /app/2295170/
+URL:https://store.steampowered.com/app/2295170/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3660710@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Armatus
+DESCRIPTION:Wishlist rank #196 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3660710/
+URL:https://store.steampowered.com/app/3660710/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3470500@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Ember and Blade
+DESCRIPTION:Wishlist rank #459 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3470500/
+URL:https://store.steampowered.com/app/3470500/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4944410@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:High Roller Penny
+DESCRIPTION:Wishlist rank #708 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4944410/
+URL:https://store.steampowered.com/app/4944410/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4894750@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Paper Shredder
+DESCRIPTION:Wishlist rank #220 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4894750/
+URL:https://store.steampowered.com/app/4894750/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3015820@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:To Kill a God
+DESCRIPTION:Wishlist rank #528 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3015820/
+URL:https://store.steampowered.com/app/3015820/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3751230@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Danganronpa 2x2
+DESCRIPTION:Wishlist rank #107 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3751230/
+URL:https://store.steampowered.com/app/3751230/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5577160@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Untangle The Internet
+DESCRIPTION:Wishlist rank #358 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/5577160/
+URL:https://store.steampowered.com/app/5577160/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4814120@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:ANANTA
+DESCRIPTION:Wishlist rank #35 on 2026-12-19\nhttps://store.steampowered.com
+ /app/4814120/
+URL:https://store.steampowered.com/app/4814120/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4260840@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:STRANGER THAN HEAVEN
+DESCRIPTION:Wishlist rank #50 on 2026-12-19\nhttps://store.steampowered.com
+ /app/4260840/
+URL:https://store.steampowered.com/app/4260840/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2348250@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:13Z: The Zodiac Trials
+DESCRIPTION:Wishlist rank #402 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2348250/
+URL:https://store.steampowered.com/app/2348250/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4163270@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Half Grip
+DESCRIPTION:Wishlist rank #464 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4163270/
+URL:https://store.steampowered.com/app/4163270/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4193690@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Terranigma
+DESCRIPTION:Wishlist rank #771 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4193690/
+URL:https://store.steampowered.com/app/4193690/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1637460@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:TankRat
+DESCRIPTION:Wishlist rank #80 on 2026-12-19\nhttps://store.steampowered.com
+ /app/1637460/
+URL:https://store.steampowered.com/app/1637460/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2359660@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Arisen Force: Vonimir
+DESCRIPTION:Wishlist rank #652 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2359660/
+URL:https://store.steampowered.com/app/2359660/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4554250@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Hellforged
+DESCRIPTION:Wishlist rank #335 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4554250/
+URL:https://store.steampowered.com/app/4554250/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2744160@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Construction Simulator: Evolution
+DESCRIPTION:Wishlist rank #330 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2744160/
+URL:https://store.steampowered.com/app/2744160/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3956640@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Hero's Adventure: Another Tale
+DESCRIPTION:Wishlist rank #357 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3956640/
+URL:https://store.steampowered.com/app/3956640/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2979810@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:POLYARIS
+DESCRIPTION:Wishlist rank #460 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2979810/
+URL:https://store.steampowered.com/app/2979810/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3798860@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Shutter Story
+DESCRIPTION:Wishlist rank #604 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3798860/
+URL:https://store.steampowered.com/app/3798860/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4900890@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Grr Grr Gnomes
+DESCRIPTION:Wishlist rank #846 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4900890/
+URL:https://store.steampowered.com/app/4900890/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5072600@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Family Time
+DESCRIPTION:Wishlist rank #26 on 2026-12-19\nhttps://store.steampowered.com
+ /app/5072600/
+URL:https://store.steampowered.com/app/5072600/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3438920@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:VOID DIVER: Escape from the Abyss
+DESCRIPTION:Wishlist rank #202 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3438920/
+URL:https://store.steampowered.com/app/3438920/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1207360@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Medieval Frontiers
+DESCRIPTION:Wishlist rank #551 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/1207360/
+URL:https://store.steampowered.com/app/1207360/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3810050@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Stepball
+DESCRIPTION:Wishlist rank #757 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3810050/
+URL:https://store.steampowered.com/app/3810050/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2702430@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Usual June
+DESCRIPTION:Wishlist rank #762 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2702430/
+URL:https://store.steampowered.com/app/2702430/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3517740@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Frostrail
+DESCRIPTION:Wishlist rank #58 on 2026-12-19\nhttps://store.steampowered.com
+ /app/3517740/
+URL:https://store.steampowered.com/app/3517740/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3078150@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Hawthorn
+DESCRIPTION:Wishlist rank #94 on 2026-12-19\nhttps://store.steampowered.com
+ /app/3078150/
+URL:https://store.steampowered.com/app/3078150/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2837690@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Dungeons & Dragons: Long Rest Tavern
+DESCRIPTION:Wishlist rank #404 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2837690/
+URL:https://store.steampowered.com/app/2837690/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3245640@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Starfinder: Afterlight
+DESCRIPTION:Wishlist rank #442 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3245640/
+URL:https://store.steampowered.com/app/3245640/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3058660@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:HARK THE GHOUL
+DESCRIPTION:Wishlist rank #481 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3058660/
+URL:https://store.steampowered.com/app/3058660/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4734550@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:RollerCoaster Tycoon® Wonderworks
+DESCRIPTION:Wishlist rank #681 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4734550/
+URL:https://store.steampowered.com/app/4734550/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4308420@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Arizona Sunshine®
+DESCRIPTION:Wishlist rank #716 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4308420/
+URL:https://store.steampowered.com/app/4308420/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3106270@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:HELLCARD II
+DESCRIPTION:Wishlist rank #801 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3106270/
+URL:https://store.steampowered.com/app/3106270/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4085430@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Cozy Campfire Club
+DESCRIPTION:Wishlist rank #816 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4085430/
+URL:https://store.steampowered.com/app/4085430/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2513270@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:UvsU: You vs You
+DESCRIPTION:Wishlist rank #944 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2513270/
+URL:https://store.steampowered.com/app/2513270/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3225880@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Lenin Street Geek Shop
+DESCRIPTION:Wishlist rank #535 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3225880/
+URL:https://store.steampowered.com/app/3225880/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1238190@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Ant Colony: Wild Forest
+DESCRIPTION:Wishlist rank #707 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/1238190/
+URL:https://store.steampowered.com/app/1238190/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1154960@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Ardenfall
+DESCRIPTION:Wishlist rank #473 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/1154960/
+URL:https://store.steampowered.com/app/1154960/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3376960@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Nighthold
+DESCRIPTION:Wishlist rank #729 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3376960/
+URL:https://store.steampowered.com/app/3376960/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2731030@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Dungeon Automata
+DESCRIPTION:Wishlist rank #635 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2731030/
+URL:https://store.steampowered.com/app/2731030/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3530630@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Bless You Again
+DESCRIPTION:Wishlist rank #744 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3530630/
+URL:https://store.steampowered.com/app/3530630/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3620610@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Primal Survival
+DESCRIPTION:Wishlist rank #895 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3620610/
+URL:https://store.steampowered.com/app/3620610/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1445880@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:ROCKBEASTS
+DESCRIPTION:Wishlist rank #634 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/1445880/
+URL:https://store.steampowered.com/app/1445880/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4555210@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Oar'some Adventures
+DESCRIPTION:Wishlist rank #770 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4555210/
+URL:https://store.steampowered.com/app/4555210/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2362070@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Hollow Home
+DESCRIPTION:Wishlist rank #794 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2362070/
+URL:https://store.steampowered.com/app/2362070/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3738890@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Frontline Logistics: Isarian Warfare
+DESCRIPTION:Wishlist rank #809 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3738890/
+URL:https://store.steampowered.com/app/3738890/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1846700@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Witchbrook
+DESCRIPTION:Wishlist rank #9 on 2026-12-19\nhttps://store.steampowered.com/
+ app/1846700/
+URL:https://store.steampowered.com/app/1846700/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3710600@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Warhammer 40\,000: Dark Heresy
+DESCRIPTION:Wishlist rank #22 on 2026-12-19\nhttps://store.steampowered.com
+ /app/3710600/
+URL:https://store.steampowered.com/app/3710600/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1853440@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Tropico 7
+DESCRIPTION:Wishlist rank #188 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/1853440/
+URL:https://store.steampowered.com/app/1853440/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2155070@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Fate/EXTRA Record
+DESCRIPTION:Wishlist rank #474 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2155070/
+URL:https://store.steampowered.com/app/2155070/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3644020@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Cleaner Company
+DESCRIPTION:Wishlist rank #587 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3644020/
+URL:https://store.steampowered.com/app/3644020/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4402330@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:The 9th Dragon
+DESCRIPTION:Wishlist rank #977 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4402330/
+URL:https://store.steampowered.com/app/4402330/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4078190@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:The Streamer's Alt Account Labyrinth
+DESCRIPTION:Wishlist rank #522 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4078190/
+URL:https://store.steampowered.com/app/4078190/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3356660@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Game Quest: The Backlog Battler
+DESCRIPTION:Wishlist rank #930 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3356660/
+URL:https://store.steampowered.com/app/3356660/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2659410@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Elta: Defy All Gods
+DESCRIPTION:Wishlist rank #498 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2659410/
+URL:https://store.steampowered.com/app/2659410/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2590240@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:METRO 2039
+DESCRIPTION:Wishlist rank #13 on 2026-12-19\nhttps://store.steampowered.com
+ /app/2590240/
+URL:https://store.steampowered.com/app/2590240/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4253770@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Muramasa: Revenant Blades
+DESCRIPTION:Wishlist rank #292 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4253770/
+URL:https://store.steampowered.com/app/4253770/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1747470@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Road Diner Simulator
+DESCRIPTION:Wishlist rank #399 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/1747470/
+URL:https://store.steampowered.com/app/1747470/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3749580@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:He-Man and the Masters of the Universe™: Dragon Pearl of Destruct
+ ion
+DESCRIPTION:Wishlist rank #403 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3749580/
+URL:https://store.steampowered.com/app/3749580/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1547540@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:They Are Here: Alien Abduction Horror
+DESCRIPTION:Wishlist rank #461 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/1547540/
+URL:https://store.steampowered.com/app/1547540/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4214960@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Romancing SaGa 3: Destinies United
+DESCRIPTION:Wishlist rank #503 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4214960/
+URL:https://store.steampowered.com/app/4214960/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4430020@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Hamsteria
+DESCRIPTION:Wishlist rank #669 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4430020/
+URL:https://store.steampowered.com/app/4430020/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3130220@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Sagas of Lumin
+DESCRIPTION:Wishlist rank #820 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3130220/
+URL:https://store.steampowered.com/app/3130220/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1531180@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Lost Isle
+DESCRIPTION:Wishlist rank #985 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/1531180/
+URL:https://store.steampowered.com/app/1531180/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2849490@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Outward 2
+DESCRIPTION:Wishlist rank #76 on 2026-12-19\nhttps://store.steampowered.com
+ /app/2849490/
+URL:https://store.steampowered.com/app/2849490/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2409660@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Wardens of Avalon
+DESCRIPTION:Wishlist rank #455 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2409660/
+URL:https://store.steampowered.com/app/2409660/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4029090@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Rizz Dungeon: Skeleton Key to My Heart
+DESCRIPTION:Wishlist rank #561 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4029090/
+URL:https://store.steampowered.com/app/4029090/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2366590@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Rideshare "Stimulator"
+DESCRIPTION:Wishlist rank #787 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2366590/
+URL:https://store.steampowered.com/app/2366590/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2365790@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Let's Build a Dungeon
+DESCRIPTION:Wishlist rank #266 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2365790/
+URL:https://store.steampowered.com/app/2365790/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3725190@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:There Are No Ghosts at the Grand
+DESCRIPTION:Wishlist rank #303 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3725190/
+URL:https://store.steampowered.com/app/3725190/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3680100@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:House Flipper 2 - Pets DLC
+DESCRIPTION:Wishlist rank #427 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3680100/
+URL:https://store.steampowered.com/app/3680100/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4691270@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Company of Heroes - Definitive Edition
+DESCRIPTION:Wishlist rank #630 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4691270/
+URL:https://store.steampowered.com/app/4691270/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3558670@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Tomb Raider: Legacy of Atlantis
+DESCRIPTION:Wishlist rank #18 on 2026-12-19\nhttps://store.steampowered.com
+ /app/3558670/
+URL:https://store.steampowered.com/app/3558670/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2168390@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Away Team
+DESCRIPTION:Wishlist rank #213 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2168390/
+URL:https://store.steampowered.com/app/2168390/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4416300@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Yu-Gi-Oh! TAG FORCE GX
+DESCRIPTION:Wishlist rank #466 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4416300/
+URL:https://store.steampowered.com/app/4416300/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1505940@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Orc Warchief: Strategy Story
+DESCRIPTION:Wishlist rank #676 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/1505940/
+URL:https://store.steampowered.com/app/1505940/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2963950@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Persona 4 Revival
+DESCRIPTION:Wishlist rank #16 on 2026-12-19\nhttps://store.steampowered.com
+ /app/2963950/
+URL:https://store.steampowered.com/app/2963950/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2842310@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Among Us Story: On Guard
+DESCRIPTION:Wishlist rank #685 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2842310/
+URL:https://store.steampowered.com/app/2842310/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2681560@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Train Station Project
+DESCRIPTION:Wishlist rank #1000 on 2026-12-19\nhttps://store.steampowered.c
+ om/app/2681560/
+URL:https://store.steampowered.com/app/2681560/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3602270@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Whisk
+DESCRIPTION:Wishlist rank #797 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3602270/
+URL:https://store.steampowered.com/app/3602270/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3895110@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:The Road of Dust and Sorrow
+DESCRIPTION:Wishlist rank #258 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3895110/
+URL:https://store.steampowered.com/app/3895110/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2769570@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Fable
+DESCRIPTION:Wishlist rank #4 on 2026-12-19\nhttps://store.steampowered.com/
+ app/2769570/
+URL:https://store.steampowered.com/app/2769570/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4532500@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Atelier Karia: The Night Kingdom & the Guide of Memories
+DESCRIPTION:Wishlist rank #484 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4532500/
+URL:https://store.steampowered.com/app/4532500/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1340720@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:State of Decay 3
+DESCRIPTION:Wishlist rank #24 on 2026-12-19\nhttps://store.steampowered.com
+ /app/1340720/
+URL:https://store.steampowered.com/app/1340720/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2640090@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Arcane Eats
+DESCRIPTION:Wishlist rank #588 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2640090/
+URL:https://store.steampowered.com/app/2640090/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3781790@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Eternal Anima
+DESCRIPTION:Wishlist rank #952 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3781790/
+URL:https://store.steampowered.com/app/3781790/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1963680@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:GUNDAM ROGUE ORBIT
+DESCRIPTION:Wishlist rank #127 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/1963680/
+URL:https://store.steampowered.com/app/1963680/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3802140@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Cassette Beasts 2002
+DESCRIPTION:Wishlist rank #429 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3802140/
+URL:https://store.steampowered.com/app/3802140/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4507990@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Wo Long 2: Wings of Ember
+DESCRIPTION:Wishlist rank #467 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4507990/
+URL:https://store.steampowered.com/app/4507990/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2932260@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Trine 6: Together in Time
+DESCRIPTION:Wishlist rank #869 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2932260/
+URL:https://store.steampowered.com/app/2932260/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3061930@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:CLUTCH
+DESCRIPTION:Wishlist rank #248 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3061930/
+URL:https://store.steampowered.com/app/3061930/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2795110@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Petal Runner
+DESCRIPTION:Wishlist rank #908 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2795110/
+URL:https://store.steampowered.com/app/2795110/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3255110@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Grave Seasons
+DESCRIPTION:Wishlist rank #48 on 2026-12-19\nhttps://store.steampowered.com
+ /app/3255110/
+URL:https://store.steampowered.com/app/3255110/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1173980@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Shadow of the Road
+DESCRIPTION:Wishlist rank #157 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/1173980/
+URL:https://store.steampowered.com/app/1173980/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3864940@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Trainwatch
+DESCRIPTION:Wishlist rank #967 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3864940/
+URL:https://store.steampowered.com/app/3864940/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2141130@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Road Kings
+DESCRIPTION:Wishlist rank #101 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2141130/
+URL:https://store.steampowered.com/app/2141130/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4048520@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:HAELE 3D - Pose Studio Max - Anatomy Drawing References
+DESCRIPTION:Wishlist rank #262 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4048520/
+URL:https://store.steampowered.com/app/4048520/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3462190@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:PHASE ZERO
+DESCRIPTION:Wishlist rank #422 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3462190/
+URL:https://store.steampowered.com/app/3462190/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3591510@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Frutiger Space
+DESCRIPTION:Wishlist rank #424 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3591510/
+URL:https://store.steampowered.com/app/3591510/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3432980@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Ballistic.exe
+DESCRIPTION:Wishlist rank #443 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3432980/
+URL:https://store.steampowered.com/app/3432980/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2917940@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:NAUTUS
+DESCRIPTION:Wishlist rank #506 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2917940/
+URL:https://store.steampowered.com/app/2917940/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3703630@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:The Talos Principle 3
+DESCRIPTION:Wishlist rank #586 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3703630/
+URL:https://store.steampowered.com/app/3703630/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2646170@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:My Arms Are Longer Now
+DESCRIPTION:Wishlist rank #924 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2646170/
+URL:https://store.steampowered.com/app/2646170/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2581850@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:HUMANKIND™ 2
+DESCRIPTION:Wishlist rank #380 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2581850/
+URL:https://store.steampowered.com/app/2581850/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4905780@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:The Apothecary Diaries: The False Imperial Brother
+DESCRIPTION:Wishlist rank #684 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4905780/
+URL:https://store.steampowered.com/app/4905780/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3101840@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Weiß Schwarz Online
+DESCRIPTION:Wishlist rank #949 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3101840/
+URL:https://store.steampowered.com/app/3101840/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3053470@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:MR. RECORDS
+DESCRIPTION:Wishlist rank #821 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3053470/
+URL:https://store.steampowered.com/app/3053470/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3699910@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Lines of Battle
+DESCRIPTION:Wishlist rank #786 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3699910/
+URL:https://store.steampowered.com/app/3699910/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2303850@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Toxic Crusaders
+DESCRIPTION:Wishlist rank #876 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2303850/
+URL:https://store.steampowered.com/app/2303850/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4245560@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Spyro™: A Realm Beyond
+DESCRIPTION:Wishlist rank #190 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4245560/
+URL:https://store.steampowered.com/app/4245560/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3211720@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Erosion
+DESCRIPTION:Wishlist rank #233 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3211720/
+URL:https://store.steampowered.com/app/3211720/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3509420@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Planetbase 2
+DESCRIPTION:Wishlist rank #354 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3509420/
+URL:https://store.steampowered.com/app/3509420/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3230960@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:EXODUS
+DESCRIPTION:Wishlist rank #33 on 2026-12-19\nhttps://store.steampowered.com
+ /app/3230960/
+URL:https://store.steampowered.com/app/3230960/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4354570@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:FINAL FANTASY VII REVELATION
+DESCRIPTION:Wishlist rank #39 on 2026-12-19\nhttps://store.steampowered.com
+ /app/4354570/
+URL:https://store.steampowered.com/app/4354570/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3018390@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:PSYCHO DEAD
+DESCRIPTION:Wishlist rank #789 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/3018390/
+URL:https://store.steampowered.com/app/3018390/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2153760@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Stronghold 4
+DESCRIPTION:Wishlist rank #67 on 2026-12-19\nhttps://store.steampowered.com
+ /app/2153760/
+URL:https://store.steampowered.com/app/2153760/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4113000@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:MELTY BLOOD: TWI-LUMINA
+DESCRIPTION:Wishlist rank #955 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4113000/
+URL:https://store.steampowered.com/app/4113000/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4223290@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Mega Man: Dual Override
+DESCRIPTION:Wishlist rank #309 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4223290/
+URL:https://store.steampowered.com/app/4223290/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2376260@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Mariachi Legends
+DESCRIPTION:Wishlist rank #111 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2376260/
+URL:https://store.steampowered.com/app/2376260/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2017940@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Pony Island 2: Panda Circus
+DESCRIPTION:Wishlist rank #155 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2017940/
+URL:https://store.steampowered.com/app/2017940/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4266320@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Injustice™ 3
+DESCRIPTION:Wishlist rank #478 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4266320/
+URL:https://store.steampowered.com/app/4266320/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4767480@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Lords of the Fallen II
+DESCRIPTION:Wishlist rank #65 on 2026-12-19\nhttps://store.steampowered.com
+ /app/4767480/
+URL:https://store.steampowered.com/app/4767480/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4454130@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Sword & Fairy: The Twin Blades
+DESCRIPTION:Wishlist rank #841 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4454130/
+URL:https://store.steampowered.com/app/4454130/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2573060@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Farmbotic
+DESCRIPTION:Wishlist rank #546 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/2573060/
+URL:https://store.steampowered.com/app/2573060/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4045720@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Squadron 42
+DESCRIPTION:Wishlist rank #138 on 2026-12-19\nhttps://store.steampowered.co
+ m/app/4045720/
+URL:https://store.steampowered.com/app/4045720/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1687540@steam-wishlist-tracker
+DTSTAMP:20261219T145859Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Showa American Story
+DESCRIPTION:Wishlist rank #38 on 2026-12-19\nhttps://store.steampowered.com
+ /app/1687540/
+URL:https://store.steampowered.com/app/1687540/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
